@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/React/static/css/main.59c7f37d.css",
+    "main.js": "/React/static/js/main.4e0ad8e8.js",
+    "static/media/hero-back.jpg": "/React/static/media/hero-back.a509668f14d235c0ba15.jpg",
+    "static/media/car4.jpg": "/React/static/media/car4.beeda8d110839edff146.jpg",
+    "static/media/car1.jpg": "/React/static/media/car1.814dfbe47f1df04b6205.jpg",
+    "static/media/car2.jpg": "/React/static/media/car2.feec897c240f57bc2f37.jpg",
+    "static/media/car3.jpg": "/React/static/media/car3.5e20bb92a6c6a5626ea2.jpg",
+    "static/media/logo-2.png": "/React/static/media/logo-2.96a39ae8fdd0bc4acab8.png",
+    "index.html": "/React/index.html",
+    "main.59c7f37d.css.map": "/React/static/css/main.59c7f37d.css.map",
+    "main.4e0ad8e8.js.map": "/React/static/js/main.4e0ad8e8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.59c7f37d.css",
+    "static/js/main.4e0ad8e8.js"
+  ]
+}
